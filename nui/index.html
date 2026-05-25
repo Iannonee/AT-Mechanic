@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" style="display:none">
+    <div id="topbar">
+      <div id="topbar-left">
+        <span id="brand">AT-MECHANIC</span>
+        <span id="veh-name"></span>
+        <span id="veh-plate"></span>
+      </div>
+      <div id="topbar-right">
+        <div id="duty-dot"></div>
+        <span id="duty-label">On duty</span>
+      </div>
+    </div>
+    <div id="layout">
+      <div id="sidebar">
+        <div id="search-wrap">
+          <input id="cat-search" type="text" placeholder="Cerca categoria...">
+        </div>
+        <div id="cats-list"></div>
+      </div>
+      <div id="main">
+        <div id="main-header">
+          <div id="main-title">Seleziona una categoria</div>
+          <div id="main-sub"></div>
+        </div>
+        <div id="main-body"></div>
+        <div id="footer">
+          <div id="cost-wrap">Costo totale: <span id="cost-val">€ 0</span></div>
+          <div id="btn-row">
+            <button id="btn-cancel">Annulla</button>
+            <button id="btn-reset">Reset</button>
+            <button id="btn-confirm">Conferma</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
